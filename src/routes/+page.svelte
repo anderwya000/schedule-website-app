@@ -21,7 +21,7 @@
 <Clock />
 <RemainingTime {schedule} />
 <ScheduleList {schedule} />
-<Metar />
+<!--<Metar />-->
 <Lunch />
 <Announcements />
 <Settings />
